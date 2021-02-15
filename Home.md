@@ -17,6 +17,4 @@ This repository has the objective to learn git at the same time that I'm doing t
    - CI 📺
 
 
-    
-***
 
